@@ -1,7 +1,8 @@
 ### Welcome to the ChatBot wiki!
  This is a simple chat bot made using Alexa API in python......
  It is Developed By Shourya Deep Bera (User-Unknown005)
- 
+
+ Current Version: 1.1
 
 **It is tested on:**
  1. Kali Linux 2020.3
